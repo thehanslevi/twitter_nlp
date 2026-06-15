@@ -4,7 +4,7 @@ contact: ritter.1492@osu.edu
 
 Example Usage:
 --------------
-**UPDATED:** : Added support for reading from file and writing to a tab seperated file which can have text in any column.
+**UPDATED:** : Added support for reading from file and writing to a tab separated file which can have text in any column.
 
 ```
 export TWITTER_NLP=./
